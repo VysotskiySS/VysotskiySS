@@ -13,6 +13,7 @@
 - GitLab, Proxmox, TestY, Jira, Rudesktop, Selene, Allure
 - Создание с нуля и последующая поддержка фреймворка автоматизированных тестов (Selene, Python, Pytest, Allure)
 - Разработка телеграм-бота для автоматизации рутинных задач отдела тестирования (python-telegram-bot, requests, bash, proxmox api, kaspersky api, gitlab api)
+- Анализ кода продукта с использованием агентных LLM для локализации дефектов
 - Автоматизация тестирования панели администрирования (Web) (Selene, Python, Pytest, Allure)
 - Автоматизация тестирования мобильного приложения (Android) (Uiautomator2, Python, Pytest, Allure)
 - Разбор отчетов прохождения автоматизированных тестов
